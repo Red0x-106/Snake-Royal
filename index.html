@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Snake Royal</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+         <main class="lobby">
+             <section class="game-title">
+                <h1>Snake Royal</h1>
+                <p>Grow. Survive. Conquer.</p>
+             </section>
+
+             <section class="player-box">
+                <label for="nickname">Nickname</label>
+                <input type="text" id="nickname" placeholder="Enter your nickname" maxLength="16">
+                <button id="play-btn">PLAY</button>
+             </section>
+
+             <section class="lobby-options">
+                <button id="skin-btn">
+                    <span><img src="images/skins.jpg"></span>
+                    Change Skin
+                </button>
+
+                <button id="server">
+                    <span><img src="images/server.jpg"></span>
+                    Servers
+                </button>
+             </section>
+
+             <section class="server-info">
+                <p>Server: <span id="server-name">Not selected</span></p>
+                <p>Status: <span id="server-status">Offline</span></p>
+             </section>
+         </main>
+
+         <footer>
+            <p>Snake Royal</p>
+         </footer>
+         <script src="script.js"></script>
+    </body>
+</html>

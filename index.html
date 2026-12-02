@@ -8,39 +8,58 @@
     </head>
 
     <body>
-         <main class="lobby">
-             <section class="game-title">
+
+        <div class="arena-background"></div>
+
+        <main class="lobby">
+
+            <section class="game-title">
                 <h1>Snake Royal</h1>
                 <p>Grow. Survive. Conquer.</p>
-             </section>
+            </section>
 
-             <section class="player-box">
+            <section class="player-box">
                 <label for="nickname">Nickname</label>
-                <input type="text" id="nickname" placeholder="Enter your nickname" maxLength="16">
-                <button id="play-btn">PLAY</button>
-             </section>
 
-             <section class="lobby-options">
+                <input
+                    type="text"
+                    id="nickname"
+                    placeholder="Enter your nickname"
+                    maxlength="16"
+                >
+
+                <button id="play-btn">PLAY</button>
+            </section>
+
+            <section class="lobby-options">
+
                 <button id="skin-btn">
-                    <span><img src="images/skins.jpg"></span>
+                    <span>
+                        <img src="images/skins.jpg" alt="Skins">
+                    </span>
                     Change Skin
                 </button>
 
                 <button id="server">
-                    <span><img src="images/server.jpg"></span>
+                    <span>
+                        <img src="images/servers.jpg" alt="Servers">
+                    </span>
                     Servers
                 </button>
-             </section>
 
-             <section class="server-info">
+            </section>
+
+            <section class="server-info">
                 <p>Server: <span id="server-name">Not selected</span></p>
                 <p>Status: <span id="server-status">Offline</span></p>
-             </section>
-         </main>
+            </section>
 
-         <footer>
+        </main>
+
+        <footer>
             <p>Snake Royal</p>
-         </footer>
-         <script src="script.js"></script>
+        </footer>
+
+        <script src="script.js"></script>
     </body>
 </html>

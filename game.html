@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Snake Royale - Battle</title>
+        <link rel="stylesheet" href="game.css">
+            </head>
+            <body>
+
+                <main class="game">
+                    <canvas id="game-canvas"></canvas>
+                    <section class="game-ui">
+
+                        <div class="score-box">
+                            <p>score</p>
+                        </div>
+
+                        <div class="leaderboard">
+                            <h2>Leaderboard</h2>
+
+                            <ol id="leaderboard-list">
+                                <li>player <span>0</span></li>
+                                <li>Bot <span>0</span></li>
+                                <li>Bot <span>0</span></li>
+                                <li>Bot <span>0</span></li>
+                                <li>Bot <span>0</span></li>
+                            </ol>
+                        </div>
+                    </section>
+
+                    <section class="game-status" id="game-status">
+                        <p>Get ready...</p>
+                    </section>
+
+                    <section class="game-over" id="game-over">
+                        <h1>Gamee Over</h1>
+
+                        <p>Your Score</p>
+                        <h2 id="final-score">0</h2>
+
+                        <button id="restart-btn">PLAY AGAIN</button>
+                        <button id="lobby-btn">LOBBY</button>
+                    </section>
+                </main>
+
+                <script src="game.js"></script>
+            </body>
+</html>

@@ -1,53 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width">
-        <title>Snake Royale - Battle</title>
-        <link rel="stylesheet" href="game.css">
-            </head>
-            <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Royal - Game</title>
+    <link rel="stylesheet" href="game.css">
+</head>
 
-                <main class="game">
-                    <canvas id="game-canvas"></canvas>
-                    <section class="game-ui">
+<body>
 
-                        <div class="score-box">
-    <p>Score</p>
-    <h2 id="score">0</h2>
+    <main class="game">
 
-    <p>Length</p>
-    <h2 id="length">10</h2>
-</div>
+        <header class="game-header">
 
-                        <div class="leaderboard">
-                            <h2>Leaderboard</h2>
+            <div class="score-box">
+                <p>Score</p>
+                <h2 id="score">0</h2>
+            </div>
 
-                            <ol id="leaderboard-list">
-                                <li>player <span>0</span></li>
-                                <li>Bot <span>0</span></li>
-                                <li>Bot <span>0</span></li>
-                                <li>Bot <span>0</span></li>
-                                <li>Bot <span>0</span></li>
-                            </ol>
-                        </div>
-                    </section>
+            <div class="player-name">
+                <p id="player-name">Player</p>
+            </div>
 
-                    <section class="game-status" id="game-status">
-                        <p>Get ready...</p>
-                    </section>
+            <button id="lobby-btn">LOBBY</button>
 
-                    <section class="game-over" id="game-over">
-                        <h1>Game Over</h1>
+        </header>
 
-                        <p>Your Score</p>
-                        <h2 id="final-score">0</h2>
+        <section class="game-board">
 
-                        <button id="restart-btn">PLAY AGAIN</button>
-                        <button id="lobby-btn">LOBBY</button>
-                    </section>
-                </main>
+            <canvas id="game-canvas"></canvas>
 
-                <script src="game.js"></script>
-            </body>
+        </section>
+
+        <section class="game-over" id="game-over">
+
+            <h1>Game Over</h1>
+
+            <p>Score</p>
+            <h2 id="final-score">0</h2>
+
+            <button id="restart-btn">PLAY AGAIN</button>
+
+            <button id="game-lobby-btn">LOBBY</button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
 </html>

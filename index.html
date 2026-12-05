@@ -1,65 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Snake Royal</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Royal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <body>
+<body>
 
-        <div class="arena-background"></div>
+    <main class="lobby">
 
-        <main class="lobby">
+        <section class="game-title">
+            <h1>Snake Royal</h1>
+            <p>Classic Snake Game</p>
+        </section>
 
-            <section class="game-title">
-                <h1>Snake Royal</h1>
-                <p>Grow. Survive. Conquer.</p>
-            </section>
+        <section class="player-box">
 
-            <section class="player-box">
-                <label for="nickname">Nickname</label>
+            <label for="nickname">Nickname</label>
 
-                <input
-                    type="text"
-                    id="nickname"
-                    placeholder="Enter your nickname"
-                    maxlength="16"
-                >
+            <input
+                type="text"
+                id="nickname"
+                placeholder="Enter your nickname"
+                maxlength="16"
+            >
 
-                <button id="play-btn">PLAY</button>
-            </section>
+            <button id="play-btn">PLAY</button>
 
-            <section class="lobby-options">
+        </section>
 
-                <button id="skin-btn">
-                    <span>
-                        <img src="images/skins.jpg" alt="Skins">
-                    </span>
-                    Change Skin
-                </button>
+        <section class="leaderboard">
 
-                <button id="server">
-                    <span>
-                        <img src="images/servers.jpg" alt="Servers">
-                    </span>
-                    Servers
-                </button>
+            <h2>Leaderboard</h2>
 
-            </section>
+            <ol id="leaderboard-list">
+                <li>
+                    <span>Player</span>
+                    <span>0</span>
+                </li>
 
-            <section class="server-info">
-                <p>Server: <span id="server-name">Not selected</span></p>
-                <p>Status: <span id="server-status">Offline</span></p>
-            </section>
+                <li>
+                    <span>---</span>
+                    <span>0</span>
+                </li>
 
-        </main>
+                <li>
+                    <span>---</span>
+                    <span>0</span>
+                </li>
 
-        <footer>
-            <p>Snake Royal</p>
-        </footer>
+                <li>
+                    <span>---</span>
+                    <span>0</span>
+                </li>
 
-        <script src="script.js"></script>
-    </body>
+                <li>
+                    <span>---</span>
+                    <span>0</span>
+                </li>
+            </ol>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Snake Royal</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
 </html>

@@ -6,134 +6,135 @@
 
 body {
     min-height: 100vh;
-    overflow: hidden;
     font-family: Arial, sans-serif;
-    color: white;
     background: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
 }
 
+/* Game */
+
 .game {
-    position: relative;
     width: 100vw;
     height: 100vh;
-    overflow: hidden;
-    background-image: url("images/arena.jpg");
-    background-size: cover;
-    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
+/* Header */
+
+.game-header {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 5;
+}
+
+/* Score */
+
+.score-box {
+    min-width: 90px;
+    padding: 8px 12px;
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.score-box p {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.score-box h2 {
+    margin-top: 3px;
+    font-size: 22px;
+}
+
+/* Player name */
+
+.player-name {
+    padding: 8px 15px;
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 6px;
+}
+
+.player-name p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Lobby button */
+
+#lobby-btn {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 5px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#lobby-btn:hover {
+    background: #444;
+}
+
+/* Game board */
+
+.game-board {
+    width: min(80vw, 600px);
+    height: min(80vw, 600px);
+    max-height: 80vh;
+    max-width: 80vh;
+    background: #182018;
+    border: 4px solid #555;
+    position: relative;
+}
+
+/* Canvas */
+
 #game-canvas {
-    position: absolute;
-    top: 0;
-    left: 0;
     width: 100%;
     height: 100%;
     display: block;
 }
 
-.game-ui {
-    position: absolute;
-    top: 15px;
-    left: 15px;
-    right: 15px;
-    z-index: 5;
-    pointer-events: none;
-}
+/* Game over */
 
-.score-box {
-    position: absolute;
-    top: 0;
-    left: 0;
-    min-width: 110px;
-    padding: 10px 15px;
-    border-radius: 8px;
-    background: rgba(0, 0, 0, 0.65);
-    text-align: center;
-}
-
-.score-box p {
-    font-size: 13px;
-    opacity: 0.8;
-}
-
-.score-box h2 {
-    margin-top: 3px;
-    font-size: 25px;
-}
-.player-box {
-    position: absolute;
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    padding: 10px 20px;
-    border-radius: 8px;
-    background: rgba(0, 0, 0, 0.65);
-}
-
-.player-box p {
-    font-size: 15px;
-    font-weight: bold;
-}
-
-.leaderboard {
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 190px;
-    padding: 12px 15px;
-    border-radius: 8px;
-    background: rgba(0, 0, 0, 0.65);
-}
-
-.leaderboard h2 {
-    margin-bottom: 8px;
-    font-size: 17px;
-}
-
-.leaderboard ol {
-    padding-left: 22px;
-}
-
-.leaderboard li {
-    display: flex;
-    justify-content: space-between;
-    margin: 5px 0;
-    font-size: 14px;
-}
-
-.game-status {
-    position: absolute;
-    top: 90px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 5;
-    padding: 8px 15px;
-    border-radius: 6px;
-    background: rgba(0, 0, 0, 0.5);
-    font-size: 14px;
-    text-align: center;
-}
 .game-over {
-    position: absolute;
+    position: fixed;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    z-index: 10;
-    width: 320px;
+    width: 300px;
     padding: 30px;
-    border-radius: 10px;
-    background: rgba(0, 0, 0, 0.85);
+    background: #181818;
+    border: 2px solid #444;
+    border-radius: 8px;
     text-align: center;
+    z-index: 10;
     display: none;
 }
 
 .game-over h1 {
     margin-bottom: 15px;
-    font-size: 35px;
+    font-size: 32px;
 }
 
 .game-over p {
-    font-size: 15px;
-    opacity: 0.8;
+    color: #aaa;
+    font-size: 14px;
 }
 
 .game-over h2 {
@@ -143,70 +144,62 @@ body {
 
 .game-over button {
     width: 100%;
-    padding: 12px;
+    padding: 11px;
     margin-top: 8px;
     border: none;
-    border-radius: 6px;
-    background: #7b2cff;
+    border-radius: 5px;
+    background: #3a9d44;
     color: white;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: bold;
     cursor: pointer;
 }
 
 .game-over button:hover {
-    background: #913cff;
+    background: #46b451;
 }
+
+/* Mobile */
 
 @media (max-width: 600px) {
 
-    .game-ui {
+    .game-header {
         top: 10px;
         left: 10px;
         right: 10px;
     }
 
     .score-box {
-        min-width: 85px;
-        padding: 8px 10px;
+        min-width: 70px;
+        padding: 6px 8px;
     }
 
     .score-box h2 {
-        font-size: 21px;
+        font-size: 19px;
     }
 
-    .player-box {
-        padding: 8px 12px;
+    .player-name {
+        padding: 7px 10px;
     }
 
-    .player-box p {
-        font-size: 13px;
-    }
-
-    .leaderboard {
-        width: 145px;
-        padding: 9px 10px;
-    }
-
-    .leaderboard h2 {
-        font-size: 15px;
-    }
-
-    .leaderboard li {
+    .player-name p {
         font-size: 12px;
     }
 
-    .game-status {
-        top: 75px;
+    #lobby-btn {
+        padding: 8px 10px;
         font-size: 12px;
+    }
+
+    .game-board {
+        width: 90vw;
+        height: 90vw;
+        max-width: 90vw;
+        max-height: 75vh;
     }
 
     .game-over {
-        width: 280px;
+        width: 270px;
         padding: 25px;
-    }
-
-    .game-over h1 {
-        font-size: 30px;
     }
 }

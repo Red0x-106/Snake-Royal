@@ -2,6 +2,8 @@
 
 This is site where i created a game that, many of us might have played in the keypad phone.
 
+site is live at https://red0x-106.github.io/Snake-Royal/
+
 <img width="1919" height="967" alt="image" src="https://github.com/user-attachments/assets/057a2dcc-4bba-428a-839a-5b8adca2c884" />
 
 
